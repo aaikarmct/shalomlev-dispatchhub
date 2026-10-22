@@ -1,0 +1,3 @@
+Copyright 2014 The DM Sans Project Authors (https://github.com/googlefonts/dm-fonts)
+
+https://scripts.sil.org/OFL
